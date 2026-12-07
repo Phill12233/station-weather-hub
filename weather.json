@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:42:36Z",
+  "updatedAt": "2026-12-07T18:42:43Z",
   "source": "Deutscher Wetterdienst POI und MOSMIX_L",
   "gasPathCleaningLimitC": 5.0,
   "nightWindowLocal": "20:00-06:00 Europe/Berlin",
@@ -9,15 +9,15 @@
       "code": "FRA",
       "icao": "EDDF",
       "city": "Frankfurt",
-      "currentTemp": -1.5,
-      "currentTempTime": "2026-12-07T17:30:00Z",
+      "currentTemp": -1.7,
+      "currentTempTime": "2026-12-07T18:30:00Z",
       "currentTempAgeHours": 0.2,
       "min24h": -2.8,
       "min24hTime": "2026-12-07T21:00:00Z",
       "nightMin": -2.8,
       "nightMinTime": "2026-12-07T21:00:00Z",
-      "forecastStart": "2026-12-07T18:00:00Z",
-      "forecastEnd": "2026-12-11T17:00:00Z",
+      "forecastStart": "2026-12-07T19:00:00Z",
+      "forecastEnd": "2026-12-11T18:00:00Z",
       "gasPathCleaning": "NO GO",
       "weatherStatus": "WARNING",
       "measurementStation": {
@@ -32,10 +32,6 @@
         "longitude": 8.5622
       },
       "hourly": [
-        {
-          "time": "2026-12-07T18:00:00Z",
-          "temperature": -2.3
-        },
         {
           "time": "2026-12-07T19:00:00Z",
           "temperature": -2.5
@@ -415,6 +411,10 @@
         {
           "time": "2026-12-11T17:00:00Z",
           "temperature": 4.9
+        },
+        {
+          "time": "2026-12-11T18:00:00Z",
+          "temperature": 4.5
         }
       ],
       "errors": []
@@ -424,14 +424,14 @@
       "icao": "EDDM",
       "city": "München",
       "currentTemp": -3.3,
-      "currentTempTime": "2026-12-07T17:30:00Z",
+      "currentTempTime": "2026-12-07T18:30:00Z",
       "currentTempAgeHours": 0.2,
       "min24h": -3.7,
       "min24hTime": "2026-12-07T22:00:00Z",
       "nightMin": -3.7,
       "nightMinTime": "2026-12-07T22:00:00Z",
-      "forecastStart": "2026-12-07T18:00:00Z",
-      "forecastEnd": "2026-12-11T17:00:00Z",
+      "forecastStart": "2026-12-07T19:00:00Z",
+      "forecastEnd": "2026-12-11T18:00:00Z",
       "gasPathCleaning": "NO GO",
       "weatherStatus": "WARNING",
       "measurementStation": {
@@ -446,10 +446,6 @@
         "longitude": 11.7861
       },
       "hourly": [
-        {
-          "time": "2026-12-07T18:00:00Z",
-          "temperature": -3.2
-        },
         {
           "time": "2026-12-07T19:00:00Z",
           "temperature": -3.3
@@ -829,6 +825,10 @@
         {
           "time": "2026-12-11T17:00:00Z",
           "temperature": 2.2
+        },
+        {
+          "time": "2026-12-11T18:00:00Z",
+          "temperature": 2.1
         }
       ],
       "errors": []
@@ -838,14 +838,14 @@
       "icao": "EDDB",
       "city": "Berlin Brandenburg",
       "currentTemp": 0.3,
-      "currentTempTime": "2026-12-07T17:30:00Z",
+      "currentTempTime": "2026-12-07T18:30:00Z",
       "currentTempAgeHours": 0.2,
       "min24h": 0.6,
       "min24hTime": "2026-12-07T21:00:00Z",
       "nightMin": 0.6,
       "nightMinTime": "2026-12-07T21:00:00Z",
-      "forecastStart": "2026-12-07T18:00:00Z",
-      "forecastEnd": "2026-12-11T17:00:00Z",
+      "forecastStart": "2026-12-07T19:00:00Z",
+      "forecastEnd": "2026-12-11T18:00:00Z",
       "gasPathCleaning": "NO GO",
       "weatherStatus": "WATCH",
       "measurementStation": {
@@ -860,10 +860,6 @@
         "longitude": 13.5033
       },
       "hourly": [
-        {
-          "time": "2026-12-07T18:00:00Z",
-          "temperature": 0.7
-        },
         {
           "time": "2026-12-07T19:00:00Z",
           "temperature": 0.9
@@ -1243,6 +1239,10 @@
         {
           "time": "2026-12-11T17:00:00Z",
           "temperature": 2.1
+        },
+        {
+          "time": "2026-12-11T18:00:00Z",
+          "temperature": 2.0
         }
       ],
       "errors": []
@@ -1251,15 +1251,15 @@
       "code": "HAM",
       "icao": "EDDH",
       "city": "Hamburg",
-      "currentTemp": 3.6,
-      "currentTempTime": "2026-12-07T17:30:00Z",
+      "currentTemp": 3.9,
+      "currentTempTime": "2026-12-07T18:30:00Z",
       "currentTempAgeHours": 0.2,
-      "min24h": 3.6,
-      "min24hTime": "2026-12-07T18:00:00Z",
+      "min24h": 3.7,
+      "min24hTime": "2026-12-07T19:00:00Z",
       "nightMin": 3.7,
       "nightMinTime": "2026-12-07T19:00:00Z",
-      "forecastStart": "2026-12-07T18:00:00Z",
-      "forecastEnd": "2026-12-11T17:00:00Z",
+      "forecastStart": "2026-12-07T19:00:00Z",
+      "forecastEnd": "2026-12-11T18:00:00Z",
       "gasPathCleaning": "NO GO",
       "weatherStatus": "SAFE",
       "measurementStation": {
@@ -1274,10 +1274,6 @@
         "longitude": 9.9882
       },
       "hourly": [
-        {
-          "time": "2026-12-07T18:00:00Z",
-          "temperature": 3.6
-        },
         {
           "time": "2026-12-07T19:00:00Z",
           "temperature": 3.7
@@ -1657,6 +1653,10 @@
         {
           "time": "2026-12-11T17:00:00Z",
           "temperature": 2.7
+        },
+        {
+          "time": "2026-12-11T18:00:00Z",
+          "temperature": 2.2
         }
       ],
       "errors": []
@@ -2079,15 +2079,15 @@
       "code": "STR",
       "icao": "EDDS",
       "city": "Stuttgart",
-      "currentTemp": -4.3,
-      "currentTempTime": "2026-12-07T17:30:00Z",
+      "currentTemp": -4.4,
+      "currentTempTime": "2026-12-07T18:30:00Z",
       "currentTempAgeHours": 0.2,
       "min24h": -5.2,
       "min24hTime": "2026-12-08T03:00:00Z",
       "nightMin": -5.2,
       "nightMinTime": "2026-12-08T03:00:00Z",
-      "forecastStart": "2026-12-07T18:00:00Z",
-      "forecastEnd": "2026-12-11T17:00:00Z",
+      "forecastStart": "2026-12-07T19:00:00Z",
+      "forecastEnd": "2026-12-11T18:00:00Z",
       "gasPathCleaning": "NO GO",
       "weatherStatus": "CRITICAL",
       "measurementStation": {
@@ -2102,10 +2102,6 @@
         "longitude": 9.2219
       },
       "hourly": [
-        {
-          "time": "2026-12-07T18:00:00Z",
-          "temperature": -3.9
-        },
         {
           "time": "2026-12-07T19:00:00Z",
           "temperature": -3.9
@@ -2485,6 +2481,10 @@
         {
           "time": "2026-12-11T17:00:00Z",
           "temperature": 3.3
+        },
+        {
+          "time": "2026-12-11T18:00:00Z",
+          "temperature": 3.1
         }
       ],
       "errors": []
@@ -2493,15 +2493,15 @@
       "code": "CGN",
       "icao": "EDDK",
       "city": "Köln/Bonn",
-      "currentTemp": 0.2,
-      "currentTempTime": "2026-12-07T17:30:00Z",
+      "currentTemp": 0.4,
+      "currentTempTime": "2026-12-07T18:30:00Z",
       "currentTempAgeHours": 0.2,
       "min24h": -1.1,
-      "min24hTime": "2026-12-07T18:00:00Z",
+      "min24hTime": "2026-12-07T19:00:00Z",
       "nightMin": -1.1,
       "nightMinTime": "2026-12-07T19:00:00Z",
-      "forecastStart": "2026-12-07T18:00:00Z",
-      "forecastEnd": "2026-12-11T17:00:00Z",
+      "forecastStart": "2026-12-07T19:00:00Z",
+      "forecastEnd": "2026-12-11T18:00:00Z",
       "gasPathCleaning": "NO GO",
       "weatherStatus": "WARNING",
       "measurementStation": {
@@ -2516,10 +2516,6 @@
         "longitude": 7.1427
       },
       "hourly": [
-        {
-          "time": "2026-12-07T18:00:00Z",
-          "temperature": -1.1
-        },
         {
           "time": "2026-12-07T19:00:00Z",
           "temperature": -1.1
@@ -2899,6 +2895,10 @@
         {
           "time": "2026-12-11T17:00:00Z",
           "temperature": 5.2
+        },
+        {
+          "time": "2026-12-11T18:00:00Z",
+          "temperature": 4.7
         }
       ],
       "errors": []
