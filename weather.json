@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:34:53Z",
+  "updatedAt": "2026-12-27T09:28:01Z",
   "source": "Deutscher Wetterdienst POI und MOSMIX_L",
   "gasPathCleaningLimitC": 5.0,
   "nightWindowLocal": "20:00-06:00 Europe/Berlin",
@@ -9,16 +9,16 @@
       "code": "FRA",
       "icao": "EDDF",
       "city": "Frankfurt",
-      "currentTemp": 8.1,
-      "currentTempTime": "2026-12-27T02:30:00Z",
-      "currentTempAgeHours": 0.1,
-      "min24h": 4.8,
-      "min24hTime": "2026-12-27T19:00:00Z",
-      "nightMin": 4.8,
-      "nightMinTime": "2026-12-27T19:00:00Z",
-      "forecastStart": "2026-12-27T03:00:00Z",
-      "forecastEnd": "2026-12-31T02:00:00Z",
-      "gasPathCleaning": "NO GO",
+      "currentTemp": 6.3,
+      "currentTempTime": "2026-12-27T09:15:00Z",
+      "currentTempAgeHours": 0.2,
+      "min24h": 5.0,
+      "min24hTime": "2026-12-27T20:00:00Z",
+      "nightMin": 5.0,
+      "nightMinTime": "2026-12-27T20:00:00Z",
+      "forecastStart": "2026-12-27T10:00:00Z",
+      "forecastEnd": "2026-12-31T09:00:00Z",
+      "gasPathCleaning": "GO",
       "weatherStatus": "SAFE",
       "measurementStation": {
         "stationId": "10637",
@@ -33,40 +33,12 @@
       },
       "hourly": [
         {
-          "time": "2026-12-27T03:00:00Z",
-          "temperature": 7.6
-        },
-        {
-          "time": "2026-12-27T04:00:00Z",
-          "temperature": 7.3
-        },
-        {
-          "time": "2026-12-27T05:00:00Z",
-          "temperature": 6.8
-        },
-        {
-          "time": "2026-12-27T06:00:00Z",
-          "temperature": 6.5
-        },
-        {
-          "time": "2026-12-27T07:00:00Z",
-          "temperature": 6.3
-        },
-        {
-          "time": "2026-12-27T08:00:00Z",
-          "temperature": 6.2
-        },
-        {
-          "time": "2026-12-27T09:00:00Z",
-          "temperature": 6.3
-        },
-        {
           "time": "2026-12-27T10:00:00Z",
-          "temperature": 6.7
+          "temperature": 7.0
         },
         {
           "time": "2026-12-27T11:00:00Z",
-          "temperature": 7.3
+          "temperature": 7.5
         },
         {
           "time": "2026-12-27T12:00:00Z",
@@ -78,75 +50,75 @@
         },
         {
           "time": "2026-12-27T14:00:00Z",
-          "temperature": 7.6
-        },
-        {
-          "time": "2026-12-27T15:00:00Z",
-          "temperature": 7.2
-        },
-        {
-          "time": "2026-12-27T16:00:00Z",
-          "temperature": 6.6
-        },
-        {
-          "time": "2026-12-27T17:00:00Z",
-          "temperature": 5.7
-        },
-        {
-          "time": "2026-12-27T18:00:00Z",
-          "temperature": 5.2
-        },
-        {
-          "time": "2026-12-27T19:00:00Z",
-          "temperature": 4.8
-        },
-        {
-          "time": "2026-12-27T20:00:00Z",
-          "temperature": 4.8
-        },
-        {
-          "time": "2026-12-27T21:00:00Z",
-          "temperature": 5.0
-        },
-        {
-          "time": "2026-12-27T22:00:00Z",
-          "temperature": 5.0
-        },
-        {
-          "time": "2026-12-27T23:00:00Z",
-          "temperature": 5.4
-        },
-        {
-          "time": "2026-12-28T00:00:00Z",
-          "temperature": 5.8
-        },
-        {
-          "time": "2026-12-28T01:00:00Z",
-          "temperature": 6.2
-        },
-        {
-          "time": "2026-12-28T02:00:00Z",
-          "temperature": 6.7
-        },
-        {
-          "time": "2026-12-28T03:00:00Z",
-          "temperature": 7.4
-        },
-        {
-          "time": "2026-12-28T04:00:00Z",
           "temperature": 7.5
         },
         {
-          "time": "2026-12-28T05:00:00Z",
-          "temperature": 7.9
+          "time": "2026-12-27T15:00:00Z",
+          "temperature": 7.0
         },
         {
-          "time": "2026-12-28T06:00:00Z",
+          "time": "2026-12-27T16:00:00Z",
+          "temperature": 6.4
+        },
+        {
+          "time": "2026-12-27T17:00:00Z",
+          "temperature": 5.8
+        },
+        {
+          "time": "2026-12-27T18:00:00Z",
+          "temperature": 5.5
+        },
+        {
+          "time": "2026-12-27T19:00:00Z",
+          "temperature": 5.1
+        },
+        {
+          "time": "2026-12-27T20:00:00Z",
+          "temperature": 5.0
+        },
+        {
+          "time": "2026-12-27T21:00:00Z",
+          "temperature": 5.3
+        },
+        {
+          "time": "2026-12-27T22:00:00Z",
+          "temperature": 5.3
+        },
+        {
+          "time": "2026-12-27T23:00:00Z",
+          "temperature": 5.6
+        },
+        {
+          "time": "2026-12-28T00:00:00Z",
+          "temperature": 6.0
+        },
+        {
+          "time": "2026-12-28T01:00:00Z",
+          "temperature": 6.3
+        },
+        {
+          "time": "2026-12-28T02:00:00Z",
+          "temperature": 6.8
+        },
+        {
+          "time": "2026-12-28T03:00:00Z",
+          "temperature": 7.3
+        },
+        {
+          "time": "2026-12-28T04:00:00Z",
+          "temperature": 7.7
+        },
+        {
+          "time": "2026-12-28T05:00:00Z",
           "temperature": 8.2
         },
         {
+          "time": "2026-12-28T06:00:00Z",
+          "temperature": 8.4
+        },
+        {
           "time": "2026-12-28T07:00:00Z",
-          "temperature": 8.5
+          "temperature": 8.6
         },
         {
           "time": "2026-12-28T08:00:00Z",
@@ -154,39 +126,39 @@
         },
         {
           "time": "2026-12-28T09:00:00Z",
-          "temperature": 9.2
+          "temperature": 9.3
         },
         {
           "time": "2026-12-28T10:00:00Z",
-          "temperature": 9.8
+          "temperature": 10.1
         },
         {
           "time": "2026-12-28T11:00:00Z",
-          "temperature": 10.3
-        },
-        {
-          "time": "2026-12-28T12:00:00Z",
           "temperature": 10.6
         },
         {
-          "time": "2026-12-28T13:00:00Z",
+          "time": "2026-12-28T12:00:00Z",
           "temperature": 10.8
         },
         {
+          "time": "2026-12-28T13:00:00Z",
+          "temperature": 10.9
+        },
+        {
           "time": "2026-12-28T14:00:00Z",
-          "temperature": 10.7
+          "temperature": 10.8
         },
         {
           "time": "2026-12-28T15:00:00Z",
-          "temperature": 10.3
+          "temperature": 10.5
         },
         {
           "time": "2026-12-28T16:00:00Z",
-          "temperature": 9.9
+          "temperature": 10.0
         },
         {
           "time": "2026-12-28T17:00:00Z",
-          "temperature": 9.4
+          "temperature": 9.5
         },
         {
           "time": "2026-12-28T18:00:00Z",
@@ -194,63 +166,63 @@
         },
         {
           "time": "2026-12-28T19:00:00Z",
-          "temperature": 8.7
+          "temperature": 8.6
         },
         {
           "time": "2026-12-28T20:00:00Z",
-          "temperature": 8.4
+          "temperature": 8.6
         },
         {
           "time": "2026-12-28T21:00:00Z",
-          "temperature": 8.1
+          "temperature": 8.3
         },
         {
           "time": "2026-12-28T22:00:00Z",
-          "temperature": 8.0
+          "temperature": 8.4
         },
         {
           "time": "2026-12-28T23:00:00Z",
-          "temperature": 7.7
+          "temperature": 8.0
         },
         {
           "time": "2026-12-29T00:00:00Z",
-          "temperature": 7.4
+          "temperature": 7.8
         },
         {
           "time": "2026-12-29T01:00:00Z",
-          "temperature": 7.1
+          "temperature": 7.4
         },
         {
           "time": "2026-12-29T02:00:00Z",
-          "temperature": 6.8
+          "temperature": 7.1
         },
         {
           "time": "2026-12-29T03:00:00Z",
-          "temperature": 6.8
+          "temperature": 7.0
         },
         {
           "time": "2026-12-29T04:00:00Z",
-          "temperature": 6.7
+          "temperature": 6.9
         },
         {
           "time": "2026-12-29T05:00:00Z",
-          "temperature": 6.4
-        },
-        {
-          "time": "2026-12-29T06:00:00Z",
-          "temperature": 6.4
-        },
-        {
-          "time": "2026-12-29T07:00:00Z",
-          "temperature": 6.4
-        },
-        {
-          "time": "2026-12-29T08:00:00Z",
           "temperature": 6.6
         },
         {
+          "time": "2026-12-29T06:00:00Z",
+          "temperature": 6.6
+        },
+        {
+          "time": "2026-12-29T07:00:00Z",
+          "temperature": 6.6
+        },
+        {
+          "time": "2026-12-29T08:00:00Z",
+          "temperature": 6.8
+        },
+        {
           "time": "2026-12-29T09:00:00Z",
-          "temperature": 6.9
+          "temperature": 7.1
         },
         {
           "time": "2026-12-29T10:00:00Z",
@@ -258,163 +230,191 @@
         },
         {
           "time": "2026-12-29T11:00:00Z",
-          "temperature": 8.3
+          "temperature": 8.1
         },
         {
           "time": "2026-12-29T12:00:00Z",
-          "temperature": 8.8
+          "temperature": 8.6
         },
         {
           "time": "2026-12-29T13:00:00Z",
-          "temperature": 8.9
+          "temperature": 8.7
         },
         {
           "time": "2026-12-29T14:00:00Z",
-          "temperature": 8.9
+          "temperature": 8.6
         },
         {
           "time": "2026-12-29T15:00:00Z",
-          "temperature": 8.7
-        },
-        {
-          "time": "2026-12-29T16:00:00Z",
-          "temperature": 8.3
-        },
-        {
-          "time": "2026-12-29T17:00:00Z",
-          "temperature": 8.0
-        },
-        {
-          "time": "2026-12-29T18:00:00Z",
-          "temperature": 7.9
-        },
-        {
-          "time": "2026-12-29T19:00:00Z",
-          "temperature": 7.8
-        },
-        {
-          "time": "2026-12-29T20:00:00Z",
-          "temperature": 7.6
-        },
-        {
-          "time": "2026-12-29T21:00:00Z",
-          "temperature": 7.7
-        },
-        {
-          "time": "2026-12-29T22:00:00Z",
-          "temperature": 7.7
-        },
-        {
-          "time": "2026-12-29T23:00:00Z",
-          "temperature": 7.8
-        },
-        {
-          "time": "2026-12-30T00:00:00Z",
-          "temperature": 7.8
-        },
-        {
-          "time": "2026-12-30T01:00:00Z",
-          "temperature": 7.8
-        },
-        {
-          "time": "2026-12-30T02:00:00Z",
-          "temperature": 7.7
-        },
-        {
-          "time": "2026-12-30T03:00:00Z",
-          "temperature": 7.7
-        },
-        {
-          "time": "2026-12-30T04:00:00Z",
-          "temperature": 7.7
-        },
-        {
-          "time": "2026-12-30T05:00:00Z",
-          "temperature": 7.7
-        },
-        {
-          "time": "2026-12-30T06:00:00Z",
-          "temperature": 7.9
-        },
-        {
-          "time": "2026-12-30T07:00:00Z",
-          "temperature": 8.0
-        },
-        {
-          "time": "2026-12-30T08:00:00Z",
-          "temperature": 8.0
-        },
-        {
-          "time": "2026-12-30T09:00:00Z",
-          "temperature": 8.3
-        },
-        {
-          "time": "2026-12-30T10:00:00Z",
-          "temperature": 8.7
-        },
-        {
-          "time": "2026-12-30T11:00:00Z",
-          "temperature": 9.1
-        },
-        {
-          "time": "2026-12-30T12:00:00Z",
-          "temperature": 9.3
-        },
-        {
-          "time": "2026-12-30T13:00:00Z",
-          "temperature": 9.6
-        },
-        {
-          "time": "2026-12-30T14:00:00Z",
-          "temperature": 9.8
-        },
-        {
-          "time": "2026-12-30T15:00:00Z",
-          "temperature": 9.5
-        },
-        {
-          "time": "2026-12-30T16:00:00Z",
-          "temperature": 9.2
-        },
-        {
-          "time": "2026-12-30T17:00:00Z",
-          "temperature": 8.8
-        },
-        {
-          "time": "2026-12-30T18:00:00Z",
           "temperature": 8.4
         },
         {
-          "time": "2026-12-30T19:00:00Z",
-          "temperature": 8.2
-        },
-        {
-          "time": "2026-12-30T20:00:00Z",
-          "temperature": 8.3
-        },
-        {
-          "time": "2026-12-30T21:00:00Z",
-          "temperature": 8.1
-        },
-        {
-          "time": "2026-12-30T22:00:00Z",
-          "temperature": 8.1
-        },
-        {
-          "time": "2026-12-30T23:00:00Z",
-          "temperature": 8.0
-        },
-        {
-          "time": "2026-12-31T00:00:00Z",
+          "time": "2026-12-29T16:00:00Z",
           "temperature": 7.9
         },
         {
+          "time": "2026-12-29T17:00:00Z",
+          "temperature": 7.7
+        },
+        {
+          "time": "2026-12-29T18:00:00Z",
+          "temperature": 7.4
+        },
+        {
+          "time": "2026-12-29T19:00:00Z",
+          "temperature": 7.4
+        },
+        {
+          "time": "2026-12-29T20:00:00Z",
+          "temperature": 7.2
+        },
+        {
+          "time": "2026-12-29T21:00:00Z",
+          "temperature": 7.2
+        },
+        {
+          "time": "2026-12-29T22:00:00Z",
+          "temperature": 7.3
+        },
+        {
+          "time": "2026-12-29T23:00:00Z",
+          "temperature": 7.3
+        },
+        {
+          "time": "2026-12-30T00:00:00Z",
+          "temperature": 7.3
+        },
+        {
+          "time": "2026-12-30T01:00:00Z",
+          "temperature": 7.2
+        },
+        {
+          "time": "2026-12-30T02:00:00Z",
+          "temperature": 7.1
+        },
+        {
+          "time": "2026-12-30T03:00:00Z",
+          "temperature": 7.1
+        },
+        {
+          "time": "2026-12-30T04:00:00Z",
+          "temperature": 7.1
+        },
+        {
+          "time": "2026-12-30T05:00:00Z",
+          "temperature": 7.1
+        },
+        {
+          "time": "2026-12-30T06:00:00Z",
+          "temperature": 7.3
+        },
+        {
+          "time": "2026-12-30T07:00:00Z",
+          "temperature": 7.4
+        },
+        {
+          "time": "2026-12-30T08:00:00Z",
+          "temperature": 7.4
+        },
+        {
+          "time": "2026-12-30T09:00:00Z",
+          "temperature": 7.7
+        },
+        {
+          "time": "2026-12-30T10:00:00Z",
+          "temperature": 8.0
+        },
+        {
+          "time": "2026-12-30T11:00:00Z",
+          "temperature": 8.5
+        },
+        {
+          "time": "2026-12-30T12:00:00Z",
+          "temperature": 8.6
+        },
+        {
+          "time": "2026-12-30T13:00:00Z",
+          "temperature": 8.9
+        },
+        {
+          "time": "2026-12-30T14:00:00Z",
+          "temperature": 8.9
+        },
+        {
+          "time": "2026-12-30T15:00:00Z",
+          "temperature": 8.7
+        },
+        {
+          "time": "2026-12-30T16:00:00Z",
+          "temperature": 8.5
+        },
+        {
+          "time": "2026-12-30T17:00:00Z",
+          "temperature": 8.2
+        },
+        {
+          "time": "2026-12-30T18:00:00Z",
+          "temperature": 7.7
+        },
+        {
+          "time": "2026-12-30T19:00:00Z",
+          "temperature": 7.5
+        },
+        {
+          "time": "2026-12-30T20:00:00Z",
+          "temperature": 7.5
+        },
+        {
+          "time": "2026-12-30T21:00:00Z",
+          "temperature": 7.5
+        },
+        {
+          "time": "2026-12-30T22:00:00Z",
+          "temperature": 7.4
+        },
+        {
+          "time": "2026-12-30T23:00:00Z",
+          "temperature": 7.3
+        },
+        {
+          "time": "2026-12-31T00:00:00Z",
+          "temperature": 7.3
+        },
+        {
           "time": "2026-12-31T01:00:00Z",
-          "temperature": 7.8
+          "temperature": 7.3
         },
         {
           "time": "2026-12-31T02:00:00Z",
-          "temperature": 7.7
+          "temperature": 7.3
+        },
+        {
+          "time": "2026-12-31T03:00:00Z",
+          "temperature": 7.1
+        },
+        {
+          "time": "2026-12-31T04:00:00Z",
+          "temperature": 7.0
+        },
+        {
+          "time": "2026-12-31T05:00:00Z",
+          "temperature": 7.0
+        },
+        {
+          "time": "2026-12-31T06:00:00Z",
+          "temperature": 7.0
+        },
+        {
+          "time": "2026-12-31T07:00:00Z",
+          "temperature": 6.7
+        },
+        {
+          "time": "2026-12-31T08:00:00Z",
+          "temperature": 6.7
+        },
+        {
+          "time": "2026-12-31T09:00:00Z",
+          "temperature": 6.9
         }
       ],
       "errors": []
@@ -423,15 +423,15 @@
       "code": "MUC",
       "icao": "EDDM",
       "city": "München",
-      "currentTemp": 2.5,
-      "currentTempTime": "2026-12-27T02:30:00Z",
-      "currentTempAgeHours": 0.1,
-      "min24h": 3.6,
-      "min24hTime": "2026-12-27T03:00:00Z",
-      "nightMin": 3.6,
-      "nightMinTime": "2026-12-27T03:00:00Z",
-      "forecastStart": "2026-12-27T03:00:00Z",
-      "forecastEnd": "2026-12-31T02:00:00Z",
+      "currentTemp": 5.1,
+      "currentTempTime": "2026-12-27T09:15:00Z",
+      "currentTempAgeHours": 0.2,
+      "min24h": 3.9,
+      "min24hTime": "2026-12-27T18:00:00Z",
+      "nightMin": 4.1,
+      "nightMinTime": "2026-12-27T19:00:00Z",
+      "forecastStart": "2026-12-27T10:00:00Z",
+      "forecastEnd": "2026-12-31T09:00:00Z",
       "gasPathCleaning": "NO GO",
       "weatherStatus": "SAFE",
       "measurementStation": {
@@ -447,34 +447,6 @@
       },
       "hourly": [
         {
-          "time": "2026-12-27T03:00:00Z",
-          "temperature": 3.6
-        },
-        {
-          "time": "2026-12-27T04:00:00Z",
-          "temperature": 4.2
-        },
-        {
-          "time": "2026-12-27T05:00:00Z",
-          "temperature": 4.4
-        },
-        {
-          "time": "2026-12-27T06:00:00Z",
-          "temperature": 4.8
-        },
-        {
-          "time": "2026-12-27T07:00:00Z",
-          "temperature": 4.8
-        },
-        {
-          "time": "2026-12-27T08:00:00Z",
-          "temperature": 5.0
-        },
-        {
-          "time": "2026-12-27T09:00:00Z",
-          "temperature": 5.3
-        },
-        {
           "time": "2026-12-27T10:00:00Z",
           "temperature": 5.4
         },
@@ -484,11 +456,11 @@
         },
         {
           "time": "2026-12-27T12:00:00Z",
-          "temperature": 5.7
+          "temperature": 5.5
         },
         {
           "time": "2026-12-27T13:00:00Z",
-          "temperature": 5.6
+          "temperature": 5.5
         },
         {
           "time": "2026-12-27T14:00:00Z",
@@ -496,19 +468,19 @@
         },
         {
           "time": "2026-12-27T15:00:00Z",
-          "temperature": 5.1
+          "temperature": 5.2
         },
         {
           "time": "2026-12-27T16:00:00Z",
-          "temperature": 4.5
+          "temperature": 4.7
         },
         {
           "time": "2026-12-27T17:00:00Z",
-          "temperature": 4.1
+          "temperature": 4.2
         },
         {
           "time": "2026-12-27T18:00:00Z",
-          "temperature": 3.7
+          "temperature": 3.9
         },
         {
           "time": "2026-12-27T19:00:00Z",
@@ -516,55 +488,55 @@
         },
         {
           "time": "2026-12-27T20:00:00Z",
-          "temperature": 4.2
+          "temperature": 4.3
         },
         {
           "time": "2026-12-27T21:00:00Z",
-          "temperature": 4.1
+          "temperature": 4.3
         },
         {
           "time": "2026-12-27T22:00:00Z",
-          "temperature": 4.4
+          "temperature": 4.7
         },
         {
           "time": "2026-12-27T23:00:00Z",
-          "temperature": 4.6
+          "temperature": 4.8
         },
         {
           "time": "2026-12-28T00:00:00Z",
-          "temperature": 4.8
-        },
-        {
-          "time": "2026-12-28T01:00:00Z",
-          "temperature": 4.8
-        },
-        {
-          "time": "2026-12-28T02:00:00Z",
           "temperature": 5.2
         },
         {
+          "time": "2026-12-28T01:00:00Z",
+          "temperature": 5.2
+        },
+        {
+          "time": "2026-12-28T02:00:00Z",
+          "temperature": 5.5
+        },
+        {
           "time": "2026-12-28T03:00:00Z",
-          "temperature": 5.6
+          "temperature": 5.9
         },
         {
           "time": "2026-12-28T04:00:00Z",
-          "temperature": 5.8
-        },
-        {
-          "time": "2026-12-28T05:00:00Z",
-          "temperature": 6.0
-        },
-        {
-          "time": "2026-12-28T06:00:00Z",
-          "temperature": 6.0
-        },
-        {
-          "time": "2026-12-28T07:00:00Z",
           "temperature": 6.1
         },
         {
+          "time": "2026-12-28T05:00:00Z",
+          "temperature": 6.1
+        },
+        {
+          "time": "2026-12-28T06:00:00Z",
+          "temperature": 6.2
+        },
+        {
+          "time": "2026-12-28T07:00:00Z",
+          "temperature": 6.3
+        },
+        {
           "time": "2026-12-28T08:00:00Z",
-          "temperature": 6.4
+          "temperature": 6.6
         },
         {
           "time": "2026-12-28T09:00:00Z",
@@ -572,15 +544,15 @@
         },
         {
           "time": "2026-12-28T10:00:00Z",
-          "temperature": 7.3
+          "temperature": 7.2
         },
         {
           "time": "2026-12-28T11:00:00Z",
-          "temperature": 7.4
+          "temperature": 7.5
         },
         {
           "time": "2026-12-28T12:00:00Z",
-          "temperature": 7.7
+          "temperature": 7.8
         },
         {
           "time": "2026-12-28T13:00:00Z",
@@ -588,11 +560,11 @@
         },
         {
           "time": "2026-12-28T14:00:00Z",
-          "temperature": 7.7
+          "temperature": 7.5
         },
         {
           "time": "2026-12-28T15:00:00Z",
-          "temperature": 7.5
+          "temperature": 7.3
         },
         {
           "time": "2026-12-28T16:00:00Z",
@@ -604,35 +576,35 @@
         },
         {
           "time": "2026-12-28T18:00:00Z",
-          "temperature": 7.2
+          "temperature": 7.5
         },
         {
           "time": "2026-12-28T19:00:00Z",
-          "temperature": 7.2
+          "temperature": 7.4
         },
         {
           "time": "2026-12-28T20:00:00Z",
-          "temperature": 7.0
+          "temperature": 7.4
         },
         {
           "time": "2026-12-28T21:00:00Z",
-          "temperature": 7.0
+          "temperature": 7.2
         },
         {
           "time": "2026-12-28T22:00:00Z",
-          "temperature": 6.6
+          "temperature": 6.9
         },
         {
           "time": "2026-12-28T23:00:00Z",
-          "temperature": 6.3
+          "temperature": 6.5
         },
         {
           "time": "2026-12-29T00:00:00Z",
-          "temperature": 6.1
+          "temperature": 6.3
         },
         {
           "time": "2026-12-29T01:00:00Z",
-          "temperature": 5.9
+          "temperature": 6.1
         },
         {
           "time": "2026-12-29T02:00:00Z",
@@ -640,7 +612,7 @@
         },
         {
           "time": "2026-12-29T03:00:00Z",
-          "temperature": 5.8
+          "temperature": 6.0
         },
         {
           "time": "2026-12-29T04:00:00Z",
@@ -648,155 +620,155 @@
         },
         {
           "time": "2026-12-29T05:00:00Z",
-          "temperature": 5.8
-        },
-        {
-          "time": "2026-12-29T06:00:00Z",
-          "temperature": 5.8
-        },
-        {
-          "time": "2026-12-29T07:00:00Z",
-          "temperature": 5.7
-        },
-        {
-          "time": "2026-12-29T08:00:00Z",
           "temperature": 5.9
         },
         {
-          "time": "2026-12-29T09:00:00Z",
-          "temperature": 6.3
-        },
-        {
-          "time": "2026-12-29T10:00:00Z",
-          "temperature": 7.1
-        },
-        {
-          "time": "2026-12-29T11:00:00Z",
-          "temperature": 7.6
-        },
-        {
-          "time": "2026-12-29T12:00:00Z",
-          "temperature": 8.0
-        },
-        {
-          "time": "2026-12-29T13:00:00Z",
-          "temperature": 8.0
-        },
-        {
-          "time": "2026-12-29T14:00:00Z",
-          "temperature": 7.9
-        },
-        {
-          "time": "2026-12-29T15:00:00Z",
-          "temperature": 7.3
-        },
-        {
-          "time": "2026-12-29T16:00:00Z",
-          "temperature": 6.8
-        },
-        {
-          "time": "2026-12-29T17:00:00Z",
-          "temperature": 6.4
-        },
-        {
-          "time": "2026-12-29T18:00:00Z",
+          "time": "2026-12-29T06:00:00Z",
           "temperature": 6.0
         },
         {
-          "time": "2026-12-29T19:00:00Z",
+          "time": "2026-12-29T07:00:00Z",
+          "temperature": 5.9
+        },
+        {
+          "time": "2026-12-29T08:00:00Z",
+          "temperature": 6.0
+        },
+        {
+          "time": "2026-12-29T09:00:00Z",
+          "temperature": 6.4
+        },
+        {
+          "time": "2026-12-29T10:00:00Z",
+          "temperature": 6.9
+        },
+        {
+          "time": "2026-12-29T11:00:00Z",
+          "temperature": 7.2
+        },
+        {
+          "time": "2026-12-29T12:00:00Z",
+          "temperature": 7.7
+        },
+        {
+          "time": "2026-12-29T13:00:00Z",
+          "temperature": 7.7
+        },
+        {
+          "time": "2026-12-29T14:00:00Z",
+          "temperature": 7.6
+        },
+        {
+          "time": "2026-12-29T15:00:00Z",
+          "temperature": 7.0
+        },
+        {
+          "time": "2026-12-29T16:00:00Z",
+          "temperature": 6.6
+        },
+        {
+          "time": "2026-12-29T17:00:00Z",
+          "temperature": 6.0
+        },
+        {
+          "time": "2026-12-29T18:00:00Z",
           "temperature": 5.6
         },
         {
+          "time": "2026-12-29T19:00:00Z",
+          "temperature": 5.4
+        },
+        {
           "time": "2026-12-29T20:00:00Z",
-          "temperature": 5.5
-        },
-        {
-          "time": "2026-12-29T21:00:00Z",
-          "temperature": 5.3
-        },
-        {
-          "time": "2026-12-29T22:00:00Z",
           "temperature": 5.1
         },
         {
-          "time": "2026-12-29T23:00:00Z",
+          "time": "2026-12-29T21:00:00Z",
           "temperature": 4.8
         },
         {
+          "time": "2026-12-29T22:00:00Z",
+          "temperature": 4.5
+        },
+        {
+          "time": "2026-12-29T23:00:00Z",
+          "temperature": 4.3
+        },
+        {
           "time": "2026-12-30T00:00:00Z",
-          "temperature": 4.2
-        },
-        {
-          "time": "2026-12-30T01:00:00Z",
-          "temperature": 3.9
-        },
-        {
-          "time": "2026-12-30T02:00:00Z",
           "temperature": 3.8
         },
         {
-          "time": "2026-12-30T03:00:00Z",
+          "time": "2026-12-30T01:00:00Z",
           "temperature": 3.6
         },
         {
-          "time": "2026-12-30T04:00:00Z",
+          "time": "2026-12-30T02:00:00Z",
           "temperature": 3.4
         },
         {
+          "time": "2026-12-30T03:00:00Z",
+          "temperature": 3.0
+        },
+        {
+          "time": "2026-12-30T04:00:00Z",
+          "temperature": 2.8
+        },
+        {
           "time": "2026-12-30T05:00:00Z",
-          "temperature": 3.1
+          "temperature": 2.4
         },
         {
           "time": "2026-12-30T06:00:00Z",
-          "temperature": 3.0
+          "temperature": 2.4
         },
         {
           "time": "2026-12-30T07:00:00Z",
-          "temperature": 3.0
+          "temperature": 2.3
         },
         {
           "time": "2026-12-30T08:00:00Z",
-          "temperature": 3.3
+          "temperature": 2.6
         },
         {
           "time": "2026-12-30T09:00:00Z",
-          "temperature": 4.6
+          "temperature": 3.9
         },
         {
           "time": "2026-12-30T10:00:00Z",
-          "temperature": 5.8
+          "temperature": 5.2
         },
         {
           "time": "2026-12-30T11:00:00Z",
-          "temperature": 7.1
+          "temperature": 6.1
         },
         {
           "time": "2026-12-30T12:00:00Z",
-          "temperature": 7.9
+          "temperature": 7.3
         },
         {
           "time": "2026-12-30T13:00:00Z",
-          "temperature": 8.5
+          "temperature": 8.0
         },
         {
           "time": "2026-12-30T14:00:00Z",
-          "temperature": 8.5
+          "temperature": 8.1
         },
         {
           "time": "2026-12-30T15:00:00Z",
-          "temperature": 7.8
+          "temperature": 7.7
         },
         {
           "time": "2026-12-30T16:00:00Z",
-          "temperature": 7.1
+          "temperature": 6.9
         },
         {
           "time": "2026-12-30T17:00:00Z",
-          "temperature": 6.3
+          "temperature": 6.0
         },
         {
           "time": "2026-12-30T18:00:00Z",
-          "temperature": 5.5
+          "temperature": 5.4
         },
         {
           "time": "2026-12-30T19:00:00Z",
@@ -816,19 +788,47 @@
         },
         {
           "time": "2026-12-30T23:00:00Z",
-          "temperature": 4.1
+          "temperature": 4.3
         },
         {
           "time": "2026-12-31T00:00:00Z",
-          "temperature": 4.0
+          "temperature": 4.1
         },
         {
           "time": "2026-12-31T01:00:00Z",
-          "temperature": 3.7
+          "temperature": 3.9
         },
         {
           "time": "2026-12-31T02:00:00Z",
-          "temperature": 3.7
+          "temperature": 4.0
+        },
+        {
+          "time": "2026-12-31T03:00:00Z",
+          "temperature": 4.1
+        },
+        {
+          "time": "2026-12-31T04:00:00Z",
+          "temperature": 4.1
+        },
+        {
+          "time": "2026-12-31T05:00:00Z",
+          "temperature": 4.2
+        },
+        {
+          "time": "2026-12-31T06:00:00Z",
+          "temperature": 4.1
+        },
+        {
+          "time": "2026-12-31T07:00:00Z",
+          "temperature": 4.2
+        },
+        {
+          "time": "2026-12-31T08:00:00Z",
+          "temperature": 4.5
+        },
+        {
+          "time": "2026-12-31T09:00:00Z",
+          "temperature": 4.6
         }
       ],
       "errors": []
@@ -837,15 +837,15 @@
       "code": "BER",
       "icao": "EDDB",
       "city": "Berlin Brandenburg",
-      "currentTemp": 7.9,
-      "currentTempTime": "2026-12-27T02:30:00Z",
-      "currentTempAgeHours": 0.1,
+      "currentTemp": 6.3,
+      "currentTempTime": "2026-12-27T09:15:00Z",
+      "currentTempAgeHours": 0.2,
       "min24h": 4.2,
-      "min24hTime": "2026-12-27T21:00:00Z",
+      "min24hTime": "2026-12-27T20:00:00Z",
       "nightMin": 4.2,
-      "nightMinTime": "2026-12-27T21:00:00Z",
-      "forecastStart": "2026-12-27T03:00:00Z",
-      "forecastEnd": "2026-12-31T02:00:00Z",
+      "nightMinTime": "2026-12-27T20:00:00Z",
+      "forecastStart": "2026-12-27T10:00:00Z",
+      "forecastEnd": "2026-12-31T09:00:00Z",
       "gasPathCleaning": "NO GO",
       "weatherStatus": "SAFE",
       "measurementStation": {
@@ -861,40 +861,12 @@
       },
       "hourly": [
         {
-          "time": "2026-12-27T03:00:00Z",
-          "temperature": 7.4
-        },
-        {
-          "time": "2026-12-27T04:00:00Z",
-          "temperature": 7.6
-        },
-        {
-          "time": "2026-12-27T05:00:00Z",
-          "temperature": 7.8
-        },
-        {
-          "time": "2026-12-27T06:00:00Z",
-          "temperature": 7.8
-        },
-        {
-          "time": "2026-12-27T07:00:00Z",
-          "temperature": 7.4
-        },
-        {
-          "time": "2026-12-27T08:00:00Z",
-          "temperature": 7.0
-        },
-        {
-          "time": "2026-12-27T09:00:00Z",
-          "temperature": 6.8
-        },
-        {
           "time": "2026-12-27T10:00:00Z",
           "temperature": 7.0
         },
         {
           "time": "2026-12-27T11:00:00Z",
-          "temperature": 7.3
+          "temperature": 7.2
         },
         {
           "time": "2026-12-27T12:00:00Z",
@@ -906,7 +878,7 @@
         },
         {
           "time": "2026-12-27T14:00:00Z",
-          "temperature": 6.9
+          "temperature": 7.0
         },
         {
           "time": "2026-12-27T15:00:00Z",
@@ -914,7 +886,7 @@
         },
         {
           "time": "2026-12-27T16:00:00Z",
-          "temperature": 5.7
+          "temperature": 5.6
         },
         {
           "time": "2026-12-27T17:00:00Z",
@@ -926,11 +898,11 @@
         },
         {
           "time": "2026-12-27T19:00:00Z",
-          "temperature": 4.4
+          "temperature": 4.3
         },
         {
           "time": "2026-12-27T20:00:00Z",
-          "temperature": 4.3
+          "temperature": 4.2
         },
         {
           "time": "2026-12-27T21:00:00Z",
@@ -938,11 +910,11 @@
         },
         {
           "time": "2026-12-27T22:00:00Z",
-          "temperature": 4.3
+          "temperature": 4.2
         },
         {
           "time": "2026-12-27T23:00:00Z",
-          "temperature": 4.3
+          "temperature": 4.2
         },
         {
           "time": "2026-12-28T00:00:00Z",
@@ -954,19 +926,19 @@
         },
         {
           "time": "2026-12-28T02:00:00Z",
-          "temperature": 4.2
+          "temperature": 4.4
         },
         {
           "time": "2026-12-28T03:00:00Z",
-          "temperature": 4.6
+          "temperature": 4.7
         },
         {
           "time": "2026-12-28T04:00:00Z",
-          "temperature": 4.6
+          "temperature": 4.8
         },
         {
           "time": "2026-12-28T05:00:00Z",
-          "temperature": 5.1
+          "temperature": 5.2
         },
         {
           "time": "2026-12-28T06:00:00Z",
@@ -974,7 +946,7 @@
         },
         {
           "time": "2026-12-28T07:00:00Z",
-          "temperature": 6.0
+          "temperature": 5.9
         },
         {
           "time": "2026-12-28T08:00:00Z",
@@ -982,27 +954,27 @@
         },
         {
           "time": "2026-12-28T09:00:00Z",
-          "temperature": 7.1
+          "temperature": 6.8
         },
         {
           "time": "2026-12-28T10:00:00Z",
-          "temperature": 7.6
+          "temperature": 7.4
         },
         {
           "time": "2026-12-28T11:00:00Z",
-          "temperature": 7.9
+          "temperature": 7.8
         },
         {
           "time": "2026-12-28T12:00:00Z",
-          "temperature": 8.2
+          "temperature": 8.1
         },
         {
           "time": "2026-12-28T13:00:00Z",
-          "temperature": 8.2
+          "temperature": 8.3
         },
         {
           "time": "2026-12-28T14:00:00Z",
-          "temperature": 8.0
+          "temperature": 8.1
         },
         {
           "time": "2026-12-28T15:00:00Z",
@@ -1010,39 +982,39 @@
         },
         {
           "time": "2026-12-28T16:00:00Z",
-          "temperature": 7.4
+          "temperature": 7.5
         },
         {
           "time": "2026-12-28T17:00:00Z",
-          "temperature": 6.9
+          "temperature": 7.1
         },
         {
           "time": "2026-12-28T18:00:00Z",
-          "temperature": 6.8
+          "temperature": 6.9
         },
         {
           "time": "2026-12-28T19:00:00Z",
-          "temperature": 6.5
+          "temperature": 6.7
         },
         {
           "time": "2026-12-28T20:00:00Z",
-          "temperature": 6.3
+          "temperature": 6.5
         },
         {
           "time": "2026-12-28T21:00:00Z",
-          "temperature": 6.2
+          "temperature": 6.3
         },
         {
           "time": "2026-12-28T22:00:00Z",
-          "temperature": 6.1
+          "temperature": 6.2
         },
         {
           "time": "2026-12-28T23:00:00Z",
-          "temperature": 6.0
+          "temperature": 6.1
         },
         {
           "time": "2026-12-29T00:00:00Z",
-          "temperature": 6.2
+          "temperature": 6.1
         },
         {
           "time": "2026-12-29T01:00:00Z",
@@ -1050,199 +1022,227 @@
         },
         {
           "time": "2026-12-29T02:00:00Z",
-          "temperature": 6.3
+          "temperature": 6.0
         },
         {
           "time": "2026-12-29T03:00:00Z",
-          "temperature": 6.2
+          "temperature": 5.9
         },
         {
           "time": "2026-12-29T04:00:00Z",
-          "temperature": 6.2
+          "temperature": 5.9
         },
         {
           "time": "2026-12-29T05:00:00Z",
-          "temperature": 6.2
+          "temperature": 5.9
         },
         {
           "time": "2026-12-29T06:00:00Z",
-          "temperature": 6.1
+          "temperature": 5.9
         },
         {
           "time": "2026-12-29T07:00:00Z",
-          "temperature": 6.2
+          "temperature": 5.9
         },
         {
           "time": "2026-12-29T08:00:00Z",
-          "temperature": 6.3
+          "temperature": 5.9
         },
         {
           "time": "2026-12-29T09:00:00Z",
-          "temperature": 6.5
-        },
-        {
-          "time": "2026-12-29T10:00:00Z",
-          "temperature": 6.9
-        },
-        {
-          "time": "2026-12-29T11:00:00Z",
-          "temperature": 7.2
-        },
-        {
-          "time": "2026-12-29T12:00:00Z",
-          "temperature": 7.3
-        },
-        {
-          "time": "2026-12-29T13:00:00Z",
-          "temperature": 7.4
-        },
-        {
-          "time": "2026-12-29T14:00:00Z",
-          "temperature": 7.2
-        },
-        {
-          "time": "2026-12-29T15:00:00Z",
-          "temperature": 7.2
-        },
-        {
-          "time": "2026-12-29T16:00:00Z",
-          "temperature": 6.9
-        },
-        {
-          "time": "2026-12-29T17:00:00Z",
-          "temperature": 6.7
-        },
-        {
-          "time": "2026-12-29T18:00:00Z",
-          "temperature": 6.5
-        },
-        {
-          "time": "2026-12-29T19:00:00Z",
-          "temperature": 6.5
-        },
-        {
-          "time": "2026-12-29T20:00:00Z",
-          "temperature": 6.4
-        },
-        {
-          "time": "2026-12-29T21:00:00Z",
-          "temperature": 6.4
-        },
-        {
-          "time": "2026-12-29T22:00:00Z",
-          "temperature": 6.4
-        },
-        {
-          "time": "2026-12-29T23:00:00Z",
           "temperature": 6.2
         },
         {
-          "time": "2026-12-30T00:00:00Z",
-          "temperature": 6.3
+          "time": "2026-12-29T10:00:00Z",
+          "temperature": 6.7
         },
         {
-          "time": "2026-12-30T01:00:00Z",
-          "temperature": 6.4
-        },
-        {
-          "time": "2026-12-30T02:00:00Z",
-          "temperature": 6.5
-        },
-        {
-          "time": "2026-12-30T03:00:00Z",
-          "temperature": 6.8
-        },
-        {
-          "time": "2026-12-30T04:00:00Z",
-          "temperature": 6.9
-        },
-        {
-          "time": "2026-12-30T05:00:00Z",
-          "temperature": 7.2
-        },
-        {
-          "time": "2026-12-30T06:00:00Z",
-          "temperature": 7.3
-        },
-        {
-          "time": "2026-12-30T07:00:00Z",
-          "temperature": 7.4
-        },
-        {
-          "time": "2026-12-30T08:00:00Z",
-          "temperature": 7.7
-        },
-        {
-          "time": "2026-12-30T09:00:00Z",
-          "temperature": 8.1
-        },
-        {
-          "time": "2026-12-30T10:00:00Z",
-          "temperature": 8.6
-        },
-        {
-          "time": "2026-12-30T11:00:00Z",
-          "temperature": 9.2
-        },
-        {
-          "time": "2026-12-30T12:00:00Z",
-          "temperature": 9.5
-        },
-        {
-          "time": "2026-12-30T13:00:00Z",
-          "temperature": 9.6
-        },
-        {
-          "time": "2026-12-30T14:00:00Z",
-          "temperature": 9.4
-        },
-        {
-          "time": "2026-12-30T15:00:00Z",
-          "temperature": 8.9
-        },
-        {
-          "time": "2026-12-30T16:00:00Z",
-          "temperature": 8.6
-        },
-        {
-          "time": "2026-12-30T17:00:00Z",
-          "temperature": 8.4
-        },
-        {
-          "time": "2026-12-30T18:00:00Z",
-          "temperature": 8.1
-        },
-        {
-          "time": "2026-12-30T19:00:00Z",
-          "temperature": 8.0
-        },
-        {
-          "time": "2026-12-30T20:00:00Z",
-          "temperature": 7.9
-        },
-        {
-          "time": "2026-12-30T21:00:00Z",
-          "temperature": 7.7
-        },
-        {
-          "time": "2026-12-30T22:00:00Z",
-          "temperature": 7.6
-        },
-        {
-          "time": "2026-12-30T23:00:00Z",
-          "temperature": 7.5
-        },
-        {
-          "time": "2026-12-31T00:00:00Z",
-          "temperature": 7.3
-        },
-        {
-          "time": "2026-12-31T01:00:00Z",
+          "time": "2026-12-29T11:00:00Z",
           "temperature": 7.0
         },
         {
-          "time": "2026-12-31T02:00:00Z",
+          "time": "2026-12-29T12:00:00Z",
+          "temperature": 7.2
+        },
+        {
+          "time": "2026-12-29T13:00:00Z",
+          "temperature": 7.1
+        },
+        {
+          "time": "2026-12-29T14:00:00Z",
+          "temperature": 7.0
+        },
+        {
+          "time": "2026-12-29T15:00:00Z",
           "temperature": 6.8
+        },
+        {
+          "time": "2026-12-29T16:00:00Z",
+          "temperature": 6.6
+        },
+        {
+          "time": "2026-12-29T17:00:00Z",
+          "temperature": 6.3
+        },
+        {
+          "time": "2026-12-29T18:00:00Z",
+          "temperature": 6.2
+        },
+        {
+          "time": "2026-12-29T19:00:00Z",
+          "temperature": 6.3
+        },
+        {
+          "time": "2026-12-29T20:00:00Z",
+          "temperature": 6.2
+        },
+        {
+          "time": "2026-12-29T21:00:00Z",
+          "temperature": 6.2
+        },
+        {
+          "time": "2026-12-29T22:00:00Z",
+          "temperature": 6.2
+        },
+        {
+          "time": "2026-12-29T23:00:00Z",
+          "temperature": 6.1
+        },
+        {
+          "time": "2026-12-30T00:00:00Z",
+          "temperature": 6.0
+        },
+        {
+          "time": "2026-12-30T01:00:00Z",
+          "temperature": 6.2
+        },
+        {
+          "time": "2026-12-30T02:00:00Z",
+          "temperature": 6.2
+        },
+        {
+          "time": "2026-12-30T03:00:00Z",
+          "temperature": 6.4
+        },
+        {
+          "time": "2026-12-30T04:00:00Z",
+          "temperature": 6.5
+        },
+        {
+          "time": "2026-12-30T05:00:00Z",
+          "temperature": 6.6
+        },
+        {
+          "time": "2026-12-30T06:00:00Z",
+          "temperature": 6.8
+        },
+        {
+          "time": "2026-12-30T07:00:00Z",
+          "temperature": 6.9
+        },
+        {
+          "time": "2026-12-30T08:00:00Z",
+          "temperature": 7.2
+        },
+        {
+          "time": "2026-12-30T09:00:00Z",
+          "temperature": 7.7
+        },
+        {
+          "time": "2026-12-30T10:00:00Z",
+          "temperature": 8.0
+        },
+        {
+          "time": "2026-12-30T11:00:00Z",
+          "temperature": 8.6
+        },
+        {
+          "time": "2026-12-30T12:00:00Z",
+          "temperature": 9.0
+        },
+        {
+          "time": "2026-12-30T13:00:00Z",
+          "temperature": 9.0
+        },
+        {
+          "time": "2026-12-30T14:00:00Z",
+          "temperature": 8.8
+        },
+        {
+          "time": "2026-12-30T15:00:00Z",
+          "temperature": 8.5
+        },
+        {
+          "time": "2026-12-30T16:00:00Z",
+          "temperature": 8.4
+        },
+        {
+          "time": "2026-12-30T17:00:00Z",
+          "temperature": 8.1
+        },
+        {
+          "time": "2026-12-30T18:00:00Z",
+          "temperature": 7.9
+        },
+        {
+          "time": "2026-12-30T19:00:00Z",
+          "temperature": 7.7
+        },
+        {
+          "time": "2026-12-30T20:00:00Z",
+          "temperature": 7.5
+        },
+        {
+          "time": "2026-12-30T21:00:00Z",
+          "temperature": 7.3
+        },
+        {
+          "time": "2026-12-30T22:00:00Z",
+          "temperature": 7.1
+        },
+        {
+          "time": "2026-12-30T23:00:00Z",
+          "temperature": 7.0
+        },
+        {
+          "time": "2026-12-31T00:00:00Z",
+          "temperature": 6.8
+        },
+        {
+          "time": "2026-12-31T01:00:00Z",
+          "temperature": 6.6
+        },
+        {
+          "time": "2026-12-31T02:00:00Z",
+          "temperature": 6.5
+        },
+        {
+          "time": "2026-12-31T03:00:00Z",
+          "temperature": 6.4
+        },
+        {
+          "time": "2026-12-31T04:00:00Z",
+          "temperature": 6.3
+        },
+        {
+          "time": "2026-12-31T05:00:00Z",
+          "temperature": 6.3
+        },
+        {
+          "time": "2026-12-31T06:00:00Z",
+          "temperature": 6.2
+        },
+        {
+          "time": "2026-12-31T07:00:00Z",
+          "temperature": 6.2
+        },
+        {
+          "time": "2026-12-31T08:00:00Z",
+          "temperature": 6.1
+        },
+        {
+          "time": "2026-12-31T09:00:00Z",
+          "temperature": 6.3
         }
       ],
       "errors": []
@@ -1251,15 +1251,15 @@
       "code": "HAM",
       "icao": "EDDH",
       "city": "Hamburg",
-      "currentTemp": 7.5,
-      "currentTempTime": "2026-12-27T02:30:00Z",
-      "currentTempAgeHours": 0.1,
-      "min24h": 6.1,
-      "min24hTime": "2026-12-27T07:00:00Z",
+      "currentTemp": 5.7,
+      "currentTempTime": "2026-12-27T09:15:00Z",
+      "currentTempAgeHours": 0.2,
+      "min24h": 6.2,
+      "min24hTime": "2026-12-27T10:00:00Z",
       "nightMin": 6.5,
-      "nightMinTime": "2026-12-27T23:00:00Z",
-      "forecastStart": "2026-12-27T03:00:00Z",
-      "forecastEnd": "2026-12-31T02:00:00Z",
+      "nightMinTime": "2026-12-27T20:00:00Z",
+      "forecastStart": "2026-12-27T10:00:00Z",
+      "forecastEnd": "2026-12-31T09:00:00Z",
       "gasPathCleaning": "GO",
       "weatherStatus": "SAFE",
       "measurementStation": {
@@ -1275,64 +1275,36 @@
       },
       "hourly": [
         {
-          "time": "2026-12-27T03:00:00Z",
-          "temperature": 7.3
-        },
-        {
-          "time": "2026-12-27T04:00:00Z",
-          "temperature": 6.9
-        },
-        {
-          "time": "2026-12-27T05:00:00Z",
-          "temperature": 6.6
-        },
-        {
-          "time": "2026-12-27T06:00:00Z",
-          "temperature": 6.3
-        },
-        {
-          "time": "2026-12-27T07:00:00Z",
-          "temperature": 6.1
-        },
-        {
-          "time": "2026-12-27T08:00:00Z",
-          "temperature": 6.1
-        },
-        {
-          "time": "2026-12-27T09:00:00Z",
-          "temperature": 6.1
-        },
-        {
           "time": "2026-12-27T10:00:00Z",
-          "temperature": 6.4
+          "temperature": 6.2
         },
         {
           "time": "2026-12-27T11:00:00Z",
-          "temperature": 6.7
+          "temperature": 6.4
         },
         {
           "time": "2026-12-27T12:00:00Z",
-          "temperature": 6.9
+          "temperature": 6.6
         },
         {
           "time": "2026-12-27T13:00:00Z",
-          "temperature": 6.9
+          "temperature": 6.7
         },
         {
           "time": "2026-12-27T14:00:00Z",
-          "temperature": 6.8
+          "temperature": 6.6
         },
         {
           "time": "2026-12-27T15:00:00Z",
-          "temperature": 6.5
+          "temperature": 6.4
         },
         {
           "time": "2026-12-27T16:00:00Z",
-          "temperature": 6.5
+          "temperature": 6.4
         },
         {
           "time": "2026-12-27T17:00:00Z",
-          "temperature": 6.5
+          "temperature": 6.4
         },
         {
           "time": "2026-12-27T18:00:00Z",
@@ -1344,11 +1316,11 @@
         },
         {
           "time": "2026-12-27T20:00:00Z",
-          "temperature": 6.6
+          "temperature": 6.5
         },
         {
           "time": "2026-12-27T21:00:00Z",
-          "temperature": 6.7
+          "temperature": 6.6
         },
         {
           "time": "2026-12-27T22:00:00Z",
@@ -1364,15 +1336,15 @@
         },
         {
           "time": "2026-12-28T01:00:00Z",
-          "temperature": 7.0
+          "temperature": 7.1
         },
         {
           "time": "2026-12-28T02:00:00Z",
-          "temperature": 7.4
+          "temperature": 7.6
         },
         {
           "time": "2026-12-28T03:00:00Z",
-          "temperature": 7.8
+          "temperature": 7.7
         },
         {
           "time": "2026-12-28T04:00:00Z",
@@ -1380,7 +1352,7 @@
         },
         {
           "time": "2026-12-28T05:00:00Z",
-          "temperature": 7.9
+          "temperature": 7.8
         },
         {
           "time": "2026-12-28T06:00:00Z",
@@ -1396,7 +1368,7 @@
         },
         {
           "time": "2026-12-28T09:00:00Z",
-          "temperature": 8.1
+          "temperature": 8.0
         },
         {
           "time": "2026-12-28T10:00:00Z",
@@ -1416,15 +1388,15 @@
         },
         {
           "time": "2026-12-28T14:00:00Z",
-          "temperature": 8.2
+          "temperature": 8.1
         },
         {
           "time": "2026-12-28T15:00:00Z",
-          "temperature": 7.9
+          "temperature": 7.7
         },
         {
           "time": "2026-12-28T16:00:00Z",
-          "temperature": 7.5
+          "temperature": 7.4
         },
         {
           "time": "2026-12-28T17:00:00Z",
@@ -1432,11 +1404,11 @@
         },
         {
           "time": "2026-12-28T18:00:00Z",
-          "temperature": 7.2
+          "temperature": 7.1
         },
         {
           "time": "2026-12-28T19:00:00Z",
-          "temperature": 6.9
+          "temperature": 6.8
         },
         {
           "time": "2026-12-28T20:00:00Z",
@@ -1444,11 +1416,11 @@
         },
         {
           "time": "2026-12-28T21:00:00Z",
-          "temperature": 6.8
+          "temperature": 6.7
         },
         {
           "time": "2026-12-28T22:00:00Z",
-          "temperature": 6.7
+          "temperature": 6.6
         },
         {
           "time": "2026-12-28T23:00:00Z",
@@ -1460,11 +1432,11 @@
         },
         {
           "time": "2026-12-29T01:00:00Z",
-          "temperature": 6.4
+          "temperature": 6.5
         },
         {
           "time": "2026-12-29T02:00:00Z",
-          "temperature": 6.4
+          "temperature": 6.3
         },
         {
           "time": "2026-12-29T03:00:00Z",
@@ -1492,11 +1464,11 @@
         },
         {
           "time": "2026-12-29T09:00:00Z",
-          "temperature": 6.7
+          "temperature": 6.6
         },
         {
           "time": "2026-12-29T10:00:00Z",
-          "temperature": 6.9
+          "temperature": 6.8
         },
         {
           "time": "2026-12-29T11:00:00Z",
@@ -1508,11 +1480,11 @@
         },
         {
           "time": "2026-12-29T13:00:00Z",
-          "temperature": 7.3
+          "temperature": 7.4
         },
         {
           "time": "2026-12-29T14:00:00Z",
-          "temperature": 7.3
+          "temperature": 7.2
         },
         {
           "time": "2026-12-29T15:00:00Z",
@@ -1532,51 +1504,51 @@
         },
         {
           "time": "2026-12-29T19:00:00Z",
-          "temperature": 7.1
+          "temperature": 7.0
         },
         {
           "time": "2026-12-29T20:00:00Z",
-          "temperature": 7.2
+          "temperature": 7.0
         },
         {
           "time": "2026-12-29T21:00:00Z",
-          "temperature": 7.3
+          "temperature": 7.0
         },
         {
           "time": "2026-12-29T22:00:00Z",
-          "temperature": 7.3
+          "temperature": 7.1
         },
         {
           "time": "2026-12-29T23:00:00Z",
-          "temperature": 7.5
+          "temperature": 7.2
         },
         {
           "time": "2026-12-30T00:00:00Z",
-          "temperature": 7.9
+          "temperature": 7.5
         },
         {
           "time": "2026-12-30T01:00:00Z",
-          "temperature": 8.0
+          "temperature": 7.6
         },
         {
           "time": "2026-12-30T02:00:00Z",
-          "temperature": 8.1
+          "temperature": 7.7
         },
         {
           "time": "2026-12-30T03:00:00Z",
-          "temperature": 8.2
+          "temperature": 8.0
         },
         {
           "time": "2026-12-30T04:00:00Z",
-          "temperature": 8.4
+          "temperature": 8.1
         },
         {
           "time": "2026-12-30T05:00:00Z",
-          "temperature": 8.6
+          "temperature": 8.3
         },
         {
           "time": "2026-12-30T06:00:00Z",
-          "temperature": 8.7
+          "temperature": 8.4
         },
         {
           "time": "2026-12-30T07:00:00Z",
@@ -1584,15 +1556,15 @@
         },
         {
           "time": "2026-12-30T08:00:00Z",
-          "temperature": 8.7
+          "temperature": 8.6
         },
         {
           "time": "2026-12-30T09:00:00Z",
-          "temperature": 9.1
+          "temperature": 8.8
         },
         {
           "time": "2026-12-30T10:00:00Z",
-          "temperature": 9.3
+          "temperature": 9.2
         },
         {
           "time": "2026-12-30T11:00:00Z",
@@ -1600,11 +1572,11 @@
         },
         {
           "time": "2026-12-30T12:00:00Z",
-          "temperature": 9.4
+          "temperature": 9.3
         },
         {
           "time": "2026-12-30T13:00:00Z",
-          "temperature": 9.4
+          "temperature": 9.5
         },
         {
           "time": "2026-12-30T14:00:00Z",
@@ -1612,35 +1584,35 @@
         },
         {
           "time": "2026-12-30T15:00:00Z",
-          "temperature": 9.0
+          "temperature": 9.1
         },
         {
           "time": "2026-12-30T16:00:00Z",
-          "temperature": 8.8
+          "temperature": 8.9
         },
         {
           "time": "2026-12-30T17:00:00Z",
-          "temperature": 8.5
+          "temperature": 8.7
         },
         {
           "time": "2026-12-30T18:00:00Z",
-          "temperature": 8.3
+          "temperature": 8.5
         },
         {
           "time": "2026-12-30T19:00:00Z",
-          "temperature": 7.9
+          "temperature": 8.2
         },
         {
           "time": "2026-12-30T20:00:00Z",
-          "temperature": 7.7
+          "temperature": 7.9
         },
         {
           "time": "2026-12-30T21:00:00Z",
-          "temperature": 7.4
+          "temperature": 7.6
         },
         {
           "time": "2026-12-30T22:00:00Z",
-          "temperature": 7.2
+          "temperature": 7.3
         },
         {
           "time": "2026-12-30T23:00:00Z",
@@ -1648,15 +1620,43 @@
         },
         {
           "time": "2026-12-31T00:00:00Z",
-          "temperature": 6.8
+          "temperature": 7.0
         },
         {
           "time": "2026-12-31T01:00:00Z",
-          "temperature": 6.7
+          "temperature": 6.8
         },
         {
           "time": "2026-12-31T02:00:00Z",
           "temperature": 6.6
+        },
+        {
+          "time": "2026-12-31T03:00:00Z",
+          "temperature": 6.3
+        },
+        {
+          "time": "2026-12-31T04:00:00Z",
+          "temperature": 6.4
+        },
+        {
+          "time": "2026-12-31T05:00:00Z",
+          "temperature": 6.3
+        },
+        {
+          "time": "2026-12-31T06:00:00Z",
+          "temperature": 6.1
+        },
+        {
+          "time": "2026-12-31T07:00:00Z",
+          "temperature": 6.0
+        },
+        {
+          "time": "2026-12-31T08:00:00Z",
+          "temperature": 6.0
+        },
+        {
+          "time": "2026-12-31T09:00:00Z",
+          "temperature": 6.3
         }
       ],
       "errors": []
@@ -2079,15 +2079,15 @@
       "code": "STR",
       "icao": "EDDS",
       "city": "Stuttgart",
-      "currentTemp": 3.7,
-      "currentTempTime": "2026-12-27T02:30:00Z",
-      "currentTempAgeHours": 0.1,
-      "min24h": 3.5,
-      "min24hTime": "2026-12-27T03:00:00Z",
-      "nightMin": 3.5,
-      "nightMinTime": "2026-12-27T03:00:00Z",
-      "forecastStart": "2026-12-27T03:00:00Z",
-      "forecastEnd": "2026-12-31T02:00:00Z",
+      "currentTemp": 5.7,
+      "currentTempTime": "2026-12-27T09:15:00Z",
+      "currentTempAgeHours": 0.2,
+      "min24h": 4.8,
+      "min24hTime": "2026-12-27T19:00:00Z",
+      "nightMin": 4.8,
+      "nightMinTime": "2026-12-27T19:00:00Z",
+      "forecastStart": "2026-12-27T10:00:00Z",
+      "forecastEnd": "2026-12-31T09:00:00Z",
       "gasPathCleaning": "NO GO",
       "weatherStatus": "SAFE",
       "measurementStation": {
@@ -2103,48 +2103,20 @@
       },
       "hourly": [
         {
-          "time": "2026-12-27T03:00:00Z",
-          "temperature": 3.5
-        },
-        {
-          "time": "2026-12-27T04:00:00Z",
-          "temperature": 3.7
-        },
-        {
-          "time": "2026-12-27T05:00:00Z",
-          "temperature": 4.1
-        },
-        {
-          "time": "2026-12-27T06:00:00Z",
-          "temperature": 4.2
-        },
-        {
-          "time": "2026-12-27T07:00:00Z",
-          "temperature": 4.3
-        },
-        {
-          "time": "2026-12-27T08:00:00Z",
-          "temperature": 4.6
-        },
-        {
-          "time": "2026-12-27T09:00:00Z",
-          "temperature": 4.9
-        },
-        {
           "time": "2026-12-27T10:00:00Z",
-          "temperature": 5.2
+          "temperature": 5.5
         },
         {
           "time": "2026-12-27T11:00:00Z",
-          "temperature": 5.6
+          "temperature": 6.0
         },
         {
           "time": "2026-12-27T12:00:00Z",
-          "temperature": 5.9
+          "temperature": 6.2
         },
         {
           "time": "2026-12-27T13:00:00Z",
-          "temperature": 6.2
+          "temperature": 6.3
         },
         {
           "time": "2026-12-27T14:00:00Z",
@@ -2152,115 +2124,115 @@
         },
         {
           "time": "2026-12-27T15:00:00Z",
-          "temperature": 5.8
+          "temperature": 6.0
         },
         {
           "time": "2026-12-27T16:00:00Z",
-          "temperature": 5.5
+          "temperature": 5.7
         },
         {
           "time": "2026-12-27T17:00:00Z",
-          "temperature": 5.1
+          "temperature": 5.3
         },
         {
           "time": "2026-12-27T18:00:00Z",
-          "temperature": 4.8
+          "temperature": 5.2
         },
         {
           "time": "2026-12-27T19:00:00Z",
-          "temperature": 4.6
+          "temperature": 4.8
         },
         {
           "time": "2026-12-27T20:00:00Z",
-          "temperature": 4.8
+          "temperature": 5.0
         },
         {
           "time": "2026-12-27T21:00:00Z",
-          "temperature": 4.8
-        },
-        {
-          "time": "2026-12-27T22:00:00Z",
           "temperature": 4.9
         },
         {
+          "time": "2026-12-27T22:00:00Z",
+          "temperature": 5.3
+        },
+        {
           "time": "2026-12-27T23:00:00Z",
-          "temperature": 5.1
+          "temperature": 5.4
         },
         {
           "time": "2026-12-28T00:00:00Z",
-          "temperature": 5.1
-        },
-        {
-          "time": "2026-12-28T01:00:00Z",
-          "temperature": 5.1
-        },
-        {
-          "time": "2026-12-28T02:00:00Z",
           "temperature": 5.5
         },
         {
+          "time": "2026-12-28T01:00:00Z",
+          "temperature": 5.6
+        },
+        {
+          "time": "2026-12-28T02:00:00Z",
+          "temperature": 6.0
+        },
+        {
           "time": "2026-12-28T03:00:00Z",
-          "temperature": 6.2
+          "temperature": 6.4
         },
         {
           "time": "2026-12-28T04:00:00Z",
-          "temperature": 6.3
-        },
-        {
-          "time": "2026-12-28T05:00:00Z",
-          "temperature": 6.5
-        },
-        {
-          "time": "2026-12-28T06:00:00Z",
           "temperature": 6.6
         },
         {
+          "time": "2026-12-28T05:00:00Z",
+          "temperature": 6.9
+        },
+        {
+          "time": "2026-12-28T06:00:00Z",
+          "temperature": 6.8
+        },
+        {
           "time": "2026-12-28T07:00:00Z",
-          "temperature": 6.7
+          "temperature": 6.9
         },
         {
           "time": "2026-12-28T08:00:00Z",
-          "temperature": 7.0
+          "temperature": 7.3
         },
         {
           "time": "2026-12-28T09:00:00Z",
-          "temperature": 7.6
+          "temperature": 7.5
         },
         {
           "time": "2026-12-28T10:00:00Z",
-          "temperature": 7.9
+          "temperature": 7.8
         },
         {
           "time": "2026-12-28T11:00:00Z",
-          "temperature": 8.2
+          "temperature": 8.1
         },
         {
           "time": "2026-12-28T12:00:00Z",
-          "temperature": 8.8
-        },
-        {
-          "time": "2026-12-28T13:00:00Z",
-          "temperature": 8.8
-        },
-        {
-          "time": "2026-12-28T14:00:00Z",
-          "temperature": 8.9
-        },
-        {
-          "time": "2026-12-28T15:00:00Z",
           "temperature": 8.5
         },
         {
-          "time": "2026-12-28T16:00:00Z",
+          "time": "2026-12-28T13:00:00Z",
+          "temperature": 8.4
+        },
+        {
+          "time": "2026-12-28T14:00:00Z",
+          "temperature": 8.4
+        },
+        {
+          "time": "2026-12-28T15:00:00Z",
           "temperature": 8.2
         },
         {
+          "time": "2026-12-28T16:00:00Z",
+          "temperature": 7.9
+        },
+        {
           "time": "2026-12-28T17:00:00Z",
-          "temperature": 7.7
+          "temperature": 7.5
         },
         {
           "time": "2026-12-28T18:00:00Z",
-          "temperature": 7.5
+          "temperature": 7.3
         },
         {
           "time": "2026-12-28T19:00:00Z",
@@ -2268,15 +2240,15 @@
         },
         {
           "time": "2026-12-28T20:00:00Z",
-          "temperature": 7.3
-        },
-        {
-          "time": "2026-12-28T21:00:00Z",
           "temperature": 7.1
         },
         {
-          "time": "2026-12-28T22:00:00Z",
+          "time": "2026-12-28T21:00:00Z",
           "temperature": 6.9
+        },
+        {
+          "time": "2026-12-28T22:00:00Z",
+          "temperature": 6.7
         },
         {
           "time": "2026-12-28T23:00:00Z",
@@ -2284,15 +2256,15 @@
         },
         {
           "time": "2026-12-29T00:00:00Z",
-          "temperature": 6.5
+          "temperature": 6.7
         },
         {
           "time": "2026-12-29T01:00:00Z",
-          "temperature": 6.4
+          "temperature": 6.6
         },
         {
           "time": "2026-12-29T02:00:00Z",
-          "temperature": 6.2
+          "temperature": 6.3
         },
         {
           "time": "2026-12-29T03:00:00Z",
@@ -2300,7 +2272,7 @@
         },
         {
           "time": "2026-12-29T04:00:00Z",
-          "temperature": 6.0
+          "temperature": 5.9
         },
         {
           "time": "2026-12-29T05:00:00Z",
@@ -2316,147 +2288,147 @@
         },
         {
           "time": "2026-12-29T08:00:00Z",
-          "temperature": 5.9
-        },
-        {
-          "time": "2026-12-29T09:00:00Z",
-          "temperature": 6.5
-        },
-        {
-          "time": "2026-12-29T10:00:00Z",
-          "temperature": 7.2
-        },
-        {
-          "time": "2026-12-29T11:00:00Z",
-          "temperature": 7.9
-        },
-        {
-          "time": "2026-12-29T12:00:00Z",
-          "temperature": 8.3
-        },
-        {
-          "time": "2026-12-29T13:00:00Z",
-          "temperature": 8.7
-        },
-        {
-          "time": "2026-12-29T14:00:00Z",
-          "temperature": 8.5
-        },
-        {
-          "time": "2026-12-29T15:00:00Z",
-          "temperature": 8.1
-        },
-        {
-          "time": "2026-12-29T16:00:00Z",
-          "temperature": 7.5
-        },
-        {
-          "time": "2026-12-29T17:00:00Z",
-          "temperature": 7.2
-        },
-        {
-          "time": "2026-12-29T18:00:00Z",
-          "temperature": 6.6
-        },
-        {
-          "time": "2026-12-29T19:00:00Z",
-          "temperature": 6.2
-        },
-        {
-          "time": "2026-12-29T20:00:00Z",
           "temperature": 6.0
         },
         {
-          "time": "2026-12-29T21:00:00Z",
-          "temperature": 5.7
+          "time": "2026-12-29T09:00:00Z",
+          "temperature": 6.4
         },
         {
-          "time": "2026-12-29T22:00:00Z",
-          "temperature": 5.8
+          "time": "2026-12-29T10:00:00Z",
+          "temperature": 7.1
         },
         {
-          "time": "2026-12-29T23:00:00Z",
-          "temperature": 5.7
+          "time": "2026-12-29T11:00:00Z",
+          "temperature": 7.8
         },
         {
-          "time": "2026-12-30T00:00:00Z",
-          "temperature": 5.4
+          "time": "2026-12-29T12:00:00Z",
+          "temperature": 8.1
         },
         {
-          "time": "2026-12-30T01:00:00Z",
-          "temperature": 5.3
-        },
-        {
-          "time": "2026-12-30T02:00:00Z",
-          "temperature": 5.3
-        },
-        {
-          "time": "2026-12-30T03:00:00Z",
-          "temperature": 5.1
-        },
-        {
-          "time": "2026-12-30T04:00:00Z",
-          "temperature": 5.1
-        },
-        {
-          "time": "2026-12-30T05:00:00Z",
-          "temperature": 5.2
-        },
-        {
-          "time": "2026-12-30T06:00:00Z",
-          "temperature": 5.3
-        },
-        {
-          "time": "2026-12-30T07:00:00Z",
-          "temperature": 5.3
-        },
-        {
-          "time": "2026-12-30T08:00:00Z",
-          "temperature": 5.5
-        },
-        {
-          "time": "2026-12-30T09:00:00Z",
-          "temperature": 6.2
-        },
-        {
-          "time": "2026-12-30T10:00:00Z",
-          "temperature": 7.3
-        },
-        {
-          "time": "2026-12-30T11:00:00Z",
-          "temperature": 8.2
-        },
-        {
-          "time": "2026-12-30T12:00:00Z",
-          "temperature": 8.9
-        },
-        {
-          "time": "2026-12-30T13:00:00Z",
-          "temperature": 9.3
-        },
-        {
-          "time": "2026-12-30T14:00:00Z",
-          "temperature": 9.4
-        },
-        {
-          "time": "2026-12-30T15:00:00Z",
-          "temperature": 9.0
-        },
-        {
-          "time": "2026-12-30T16:00:00Z",
+          "time": "2026-12-29T13:00:00Z",
           "temperature": 8.5
         },
         {
-          "time": "2026-12-30T17:00:00Z",
+          "time": "2026-12-29T14:00:00Z",
+          "temperature": 8.2
+        },
+        {
+          "time": "2026-12-29T15:00:00Z",
           "temperature": 8.0
         },
         {
-          "time": "2026-12-30T18:00:00Z",
+          "time": "2026-12-29T16:00:00Z",
+          "temperature": 7.3
+        },
+        {
+          "time": "2026-12-29T17:00:00Z",
+          "temperature": 6.8
+        },
+        {
+          "time": "2026-12-29T18:00:00Z",
+          "temperature": 6.1
+        },
+        {
+          "time": "2026-12-29T19:00:00Z",
+          "temperature": 5.8
+        },
+        {
+          "time": "2026-12-29T20:00:00Z",
+          "temperature": 5.6
+        },
+        {
+          "time": "2026-12-29T21:00:00Z",
+          "temperature": 5.3
+        },
+        {
+          "time": "2026-12-29T22:00:00Z",
+          "temperature": 5.3
+        },
+        {
+          "time": "2026-12-29T23:00:00Z",
+          "temperature": 5.1
+        },
+        {
+          "time": "2026-12-30T00:00:00Z",
+          "temperature": 4.8
+        },
+        {
+          "time": "2026-12-30T01:00:00Z",
+          "temperature": 4.8
+        },
+        {
+          "time": "2026-12-30T02:00:00Z",
+          "temperature": 4.4
+        },
+        {
+          "time": "2026-12-30T03:00:00Z",
+          "temperature": 4.1
+        },
+        {
+          "time": "2026-12-30T04:00:00Z",
+          "temperature": 4.2
+        },
+        {
+          "time": "2026-12-30T05:00:00Z",
+          "temperature": 4.2
+        },
+        {
+          "time": "2026-12-30T06:00:00Z",
+          "temperature": 4.4
+        },
+        {
+          "time": "2026-12-30T07:00:00Z",
+          "temperature": 4.3
+        },
+        {
+          "time": "2026-12-30T08:00:00Z",
+          "temperature": 4.7
+        },
+        {
+          "time": "2026-12-30T09:00:00Z",
+          "temperature": 5.4
+        },
+        {
+          "time": "2026-12-30T10:00:00Z",
+          "temperature": 6.5
+        },
+        {
+          "time": "2026-12-30T11:00:00Z",
+          "temperature": 7.5
+        },
+        {
+          "time": "2026-12-30T12:00:00Z",
+          "temperature": 8.1
+        },
+        {
+          "time": "2026-12-30T13:00:00Z",
+          "temperature": 8.4
+        },
+        {
+          "time": "2026-12-30T14:00:00Z",
+          "temperature": 8.4
+        },
+        {
+          "time": "2026-12-30T15:00:00Z",
+          "temperature": 8.0
+        },
+        {
+          "time": "2026-12-30T16:00:00Z",
+          "temperature": 7.8
+        },
+        {
+          "time": "2026-12-30T17:00:00Z",
           "temperature": 7.4
         },
         {
-          "time": "2026-12-30T19:00:00Z",
+          "time": "2026-12-30T18:00:00Z",
           "temperature": 7.0
+        },
+        {
+          "time": "2026-12-30T19:00:00Z",
+          "temperature": 6.8
         },
         {
           "time": "2026-12-30T20:00:00Z",
@@ -2472,19 +2444,47 @@
         },
         {
           "time": "2026-12-30T23:00:00Z",
-          "temperature": 6.9
+          "temperature": 6.7
         },
         {
           "time": "2026-12-31T00:00:00Z",
-          "temperature": 6.9
+          "temperature": 6.5
         },
         {
           "time": "2026-12-31T01:00:00Z",
-          "temperature": 6.9
+          "temperature": 6.7
         },
         {
           "time": "2026-12-31T02:00:00Z",
+          "temperature": 6.6
+        },
+        {
+          "time": "2026-12-31T03:00:00Z",
           "temperature": 6.7
+        },
+        {
+          "time": "2026-12-31T04:00:00Z",
+          "temperature": 6.5
+        },
+        {
+          "time": "2026-12-31T05:00:00Z",
+          "temperature": 6.3
+        },
+        {
+          "time": "2026-12-31T06:00:00Z",
+          "temperature": 6.1
+        },
+        {
+          "time": "2026-12-31T07:00:00Z",
+          "temperature": 5.9
+        },
+        {
+          "time": "2026-12-31T08:00:00Z",
+          "temperature": 6.0
+        },
+        {
+          "time": "2026-12-31T09:00:00Z",
+          "temperature": 6.0
         }
       ],
       "errors": []
@@ -2493,15 +2493,15 @@
       "code": "CGN",
       "icao": "EDDK",
       "city": "Köln/Bonn",
-      "currentTemp": 6.7,
-      "currentTempTime": "2026-12-27T02:30:00Z",
-      "currentTempAgeHours": 0.1,
-      "min24h": 5.2,
-      "min24hTime": "2026-12-27T19:00:00Z",
-      "nightMin": 5.2,
+      "currentTemp": 5.9,
+      "currentTempTime": "2026-12-27T09:15:00Z",
+      "currentTempAgeHours": 0.2,
+      "min24h": 5.1,
+      "min24hTime": "2026-12-27T18:00:00Z",
+      "nightMin": 5.3,
       "nightMinTime": "2026-12-27T19:00:00Z",
-      "forecastStart": "2026-12-27T03:00:00Z",
-      "forecastEnd": "2026-12-31T02:00:00Z",
+      "forecastStart": "2026-12-27T10:00:00Z",
+      "forecastEnd": "2026-12-31T09:00:00Z",
       "gasPathCleaning": "GO",
       "weatherStatus": "SAFE",
       "measurementStation": {
@@ -2517,48 +2517,20 @@
       },
       "hourly": [
         {
-          "time": "2026-12-27T03:00:00Z",
-          "temperature": 5.9
-        },
-        {
-          "time": "2026-12-27T04:00:00Z",
-          "temperature": 5.8
-        },
-        {
-          "time": "2026-12-27T05:00:00Z",
-          "temperature": 5.5
-        },
-        {
-          "time": "2026-12-27T06:00:00Z",
-          "temperature": 5.6
-        },
-        {
-          "time": "2026-12-27T07:00:00Z",
-          "temperature": 5.5
-        },
-        {
-          "time": "2026-12-27T08:00:00Z",
-          "temperature": 5.7
-        },
-        {
-          "time": "2026-12-27T09:00:00Z",
-          "temperature": 5.9
-        },
-        {
           "time": "2026-12-27T10:00:00Z",
-          "temperature": 6.5
+          "temperature": 6.8
         },
         {
           "time": "2026-12-27T11:00:00Z",
-          "temperature": 7.1
-        },
-        {
-          "time": "2026-12-27T12:00:00Z",
           "temperature": 7.3
         },
         {
-          "time": "2026-12-27T13:00:00Z",
+          "time": "2026-12-27T12:00:00Z",
           "temperature": 7.4
+        },
+        {
+          "time": "2026-12-27T13:00:00Z",
+          "temperature": 7.3
         },
         {
           "time": "2026-12-27T14:00:00Z",
@@ -2566,23 +2538,23 @@
         },
         {
           "time": "2026-12-27T15:00:00Z",
-          "temperature": 6.8
+          "temperature": 6.9
         },
         {
           "time": "2026-12-27T16:00:00Z",
-          "temperature": 6.4
+          "temperature": 6.3
         },
         {
           "time": "2026-12-27T17:00:00Z",
-          "temperature": 5.7
+          "temperature": 5.8
         },
         {
           "time": "2026-12-27T18:00:00Z",
-          "temperature": 5.3
+          "temperature": 5.1
         },
         {
           "time": "2026-12-27T19:00:00Z",
-          "temperature": 5.2
+          "temperature": 5.3
         },
         {
           "time": "2026-12-27T20:00:00Z",
@@ -2590,7 +2562,7 @@
         },
         {
           "time": "2026-12-27T21:00:00Z",
-          "temperature": 6.1
+          "temperature": 6.0
         },
         {
           "time": "2026-12-27T22:00:00Z",
@@ -2598,31 +2570,31 @@
         },
         {
           "time": "2026-12-27T23:00:00Z",
-          "temperature": 6.6
+          "temperature": 6.4
         },
         {
           "time": "2026-12-28T00:00:00Z",
-          "temperature": 7.3
+          "temperature": 7.0
         },
         {
           "time": "2026-12-28T01:00:00Z",
-          "temperature": 7.6
+          "temperature": 7.2
         },
         {
           "time": "2026-12-28T02:00:00Z",
-          "temperature": 7.8
+          "temperature": 7.9
         },
         {
           "time": "2026-12-28T03:00:00Z",
-          "temperature": 8.3
+          "temperature": 8.1
         },
         {
           "time": "2026-12-28T04:00:00Z",
-          "temperature": 8.7
+          "temperature": 8.5
         },
         {
           "time": "2026-12-28T05:00:00Z",
-          "temperature": 8.9
+          "temperature": 8.7
         },
         {
           "time": "2026-12-28T06:00:00Z",
@@ -2630,27 +2602,27 @@
         },
         {
           "time": "2026-12-28T07:00:00Z",
-          "temperature": 9.1
+          "temperature": 9.0
         },
         {
           "time": "2026-12-28T08:00:00Z",
-          "temperature": 9.1
+          "temperature": 9.0
         },
         {
           "time": "2026-12-28T09:00:00Z",
-          "temperature": 9.3
+          "temperature": 9.1
         },
         {
           "time": "2026-12-28T10:00:00Z",
-          "temperature": 9.5
+          "temperature": 9.4
         },
         {
           "time": "2026-12-28T11:00:00Z",
-          "temperature": 9.7
+          "temperature": 9.5
         },
         {
           "time": "2026-12-28T12:00:00Z",
-          "temperature": 9.7
+          "temperature": 9.5
         },
         {
           "time": "2026-12-28T13:00:00Z",
@@ -2662,7 +2634,7 @@
         },
         {
           "time": "2026-12-28T15:00:00Z",
-          "temperature": 8.8
+          "temperature": 8.9
         },
         {
           "time": "2026-12-28T16:00:00Z",
@@ -2670,7 +2642,7 @@
         },
         {
           "time": "2026-12-28T17:00:00Z",
-          "temperature": 8.6
+          "temperature": 8.5
         },
         {
           "time": "2026-12-28T18:00:00Z",
@@ -2678,15 +2650,15 @@
         },
         {
           "time": "2026-12-28T19:00:00Z",
-          "temperature": 8.1
+          "temperature": 8.0
         },
         {
           "time": "2026-12-28T20:00:00Z",
-          "temperature": 8.2
+          "temperature": 8.0
         },
         {
           "time": "2026-12-28T21:00:00Z",
-          "temperature": 8.0
+          "temperature": 7.9
         },
         {
           "time": "2026-12-28T22:00:00Z",
@@ -2698,11 +2670,11 @@
         },
         {
           "time": "2026-12-29T00:00:00Z",
-          "temperature": 7.5
+          "temperature": 7.6
         },
         {
           "time": "2026-12-29T01:00:00Z",
-          "temperature": 7.4
+          "temperature": 7.6
         },
         {
           "time": "2026-12-29T02:00:00Z",
@@ -2718,19 +2690,19 @@
         },
         {
           "time": "2026-12-29T05:00:00Z",
-          "temperature": 7.2
+          "temperature": 7.1
         },
         {
           "time": "2026-12-29T06:00:00Z",
-          "temperature": 7.0
+          "temperature": 7.1
         },
         {
           "time": "2026-12-29T07:00:00Z",
-          "temperature": 6.9
+          "temperature": 7.0
         },
         {
           "time": "2026-12-29T08:00:00Z",
-          "temperature": 7.0
+          "temperature": 7.1
         },
         {
           "time": "2026-12-29T09:00:00Z",
@@ -2750,155 +2722,183 @@
         },
         {
           "time": "2026-12-29T13:00:00Z",
-          "temperature": 8.8
+          "temperature": 8.7
         },
         {
           "time": "2026-12-29T14:00:00Z",
-          "temperature": 8.7
+          "temperature": 8.5
         },
         {
           "time": "2026-12-29T15:00:00Z",
-          "temperature": 8.6
-        },
-        {
-          "time": "2026-12-29T16:00:00Z",
           "temperature": 8.3
         },
         {
-          "time": "2026-12-29T17:00:00Z",
-          "temperature": 8.2
-        },
-        {
-          "time": "2026-12-29T18:00:00Z",
-          "temperature": 8.1
-        },
-        {
-          "time": "2026-12-29T19:00:00Z",
-          "temperature": 7.8
-        },
-        {
-          "time": "2026-12-29T20:00:00Z",
+          "time": "2026-12-29T16:00:00Z",
           "temperature": 8.0
         },
         {
-          "time": "2026-12-29T21:00:00Z",
-          "temperature": 8.2
+          "time": "2026-12-29T17:00:00Z",
+          "temperature": 7.8
         },
         {
-          "time": "2026-12-29T22:00:00Z",
-          "temperature": 8.4
-        },
-        {
-          "time": "2026-12-29T23:00:00Z",
-          "temperature": 8.6
-        },
-        {
-          "time": "2026-12-30T00:00:00Z",
-          "temperature": 8.8
-        },
-        {
-          "time": "2026-12-30T01:00:00Z",
-          "temperature": 9.0
-        },
-        {
-          "time": "2026-12-30T02:00:00Z",
-          "temperature": 9.0
-        },
-        {
-          "time": "2026-12-30T03:00:00Z",
-          "temperature": 9.1
-        },
-        {
-          "time": "2026-12-30T04:00:00Z",
-          "temperature": 9.2
-        },
-        {
-          "time": "2026-12-30T05:00:00Z",
-          "temperature": 9.1
-        },
-        {
-          "time": "2026-12-30T06:00:00Z",
-          "temperature": 9.1
-        },
-        {
-          "time": "2026-12-30T07:00:00Z",
-          "temperature": 9.1
-        },
-        {
-          "time": "2026-12-30T08:00:00Z",
-          "temperature": 9.2
-        },
-        {
-          "time": "2026-12-30T09:00:00Z",
-          "temperature": 9.2
-        },
-        {
-          "time": "2026-12-30T10:00:00Z",
-          "temperature": 9.5
-        },
-        {
-          "time": "2026-12-30T11:00:00Z",
-          "temperature": 9.9
-        },
-        {
-          "time": "2026-12-30T12:00:00Z",
-          "temperature": 10.0
-        },
-        {
-          "time": "2026-12-30T13:00:00Z",
-          "temperature": 10.0
-        },
-        {
-          "time": "2026-12-30T14:00:00Z",
-          "temperature": 9.7
-        },
-        {
-          "time": "2026-12-30T15:00:00Z",
-          "temperature": 9.5
-        },
-        {
-          "time": "2026-12-30T16:00:00Z",
-          "temperature": 9.3
-        },
-        {
-          "time": "2026-12-30T17:00:00Z",
-          "temperature": 8.9
-        },
-        {
-          "time": "2026-12-30T18:00:00Z",
-          "temperature": 8.7
-        },
-        {
-          "time": "2026-12-30T19:00:00Z",
-          "temperature": 8.4
-        },
-        {
-          "time": "2026-12-30T20:00:00Z",
-          "temperature": 8.2
-        },
-        {
-          "time": "2026-12-30T21:00:00Z",
-          "temperature": 7.9
-        },
-        {
-          "time": "2026-12-30T22:00:00Z",
+          "time": "2026-12-29T18:00:00Z",
           "temperature": 7.7
         },
         {
-          "time": "2026-12-30T23:00:00Z",
-          "temperature": 7.7
+          "time": "2026-12-29T19:00:00Z",
+          "temperature": 7.4
         },
         {
-          "time": "2026-12-31T00:00:00Z",
+          "time": "2026-12-29T20:00:00Z",
           "temperature": 7.5
         },
         {
+          "time": "2026-12-29T21:00:00Z",
+          "temperature": 7.7
+        },
+        {
+          "time": "2026-12-29T22:00:00Z",
+          "temperature": 7.8
+        },
+        {
+          "time": "2026-12-29T23:00:00Z",
+          "temperature": 7.9
+        },
+        {
+          "time": "2026-12-30T00:00:00Z",
+          "temperature": 8.1
+        },
+        {
+          "time": "2026-12-30T01:00:00Z",
+          "temperature": 8.3
+        },
+        {
+          "time": "2026-12-30T02:00:00Z",
+          "temperature": 8.4
+        },
+        {
+          "time": "2026-12-30T03:00:00Z",
+          "temperature": 8.5
+        },
+        {
+          "time": "2026-12-30T04:00:00Z",
+          "temperature": 8.6
+        },
+        {
+          "time": "2026-12-30T05:00:00Z",
+          "temperature": 8.6
+        },
+        {
+          "time": "2026-12-30T06:00:00Z",
+          "temperature": 8.7
+        },
+        {
+          "time": "2026-12-30T07:00:00Z",
+          "temperature": 8.8
+        },
+        {
+          "time": "2026-12-30T08:00:00Z",
+          "temperature": 8.8
+        },
+        {
+          "time": "2026-12-30T09:00:00Z",
+          "temperature": 8.8
+        },
+        {
+          "time": "2026-12-30T10:00:00Z",
+          "temperature": 9.1
+        },
+        {
+          "time": "2026-12-30T11:00:00Z",
+          "temperature": 9.5
+        },
+        {
+          "time": "2026-12-30T12:00:00Z",
+          "temperature": 9.6
+        },
+        {
+          "time": "2026-12-30T13:00:00Z",
+          "temperature": 9.6
+        },
+        {
+          "time": "2026-12-30T14:00:00Z",
+          "temperature": 9.4
+        },
+        {
+          "time": "2026-12-30T15:00:00Z",
+          "temperature": 9.0
+        },
+        {
+          "time": "2026-12-30T16:00:00Z",
+          "temperature": 8.8
+        },
+        {
+          "time": "2026-12-30T17:00:00Z",
+          "temperature": 8.6
+        },
+        {
+          "time": "2026-12-30T18:00:00Z",
+          "temperature": 8.2
+        },
+        {
+          "time": "2026-12-30T19:00:00Z",
+          "temperature": 8.0
+        },
+        {
+          "time": "2026-12-30T20:00:00Z",
+          "temperature": 7.8
+        },
+        {
+          "time": "2026-12-30T21:00:00Z",
+          "temperature": 7.4
+        },
+        {
+          "time": "2026-12-30T22:00:00Z",
+          "temperature": 7.1
+        },
+        {
+          "time": "2026-12-30T23:00:00Z",
+          "temperature": 7.0
+        },
+        {
+          "time": "2026-12-31T00:00:00Z",
+          "temperature": 6.6
+        },
+        {
           "time": "2026-12-31T01:00:00Z",
-          "temperature": 7.2
+          "temperature": 6.4
         },
         {
           "time": "2026-12-31T02:00:00Z",
-          "temperature": 7.2
+          "temperature": 6.4
+        },
+        {
+          "time": "2026-12-31T03:00:00Z",
+          "temperature": 6.4
+        },
+        {
+          "time": "2026-12-31T04:00:00Z",
+          "temperature": 6.2
+        },
+        {
+          "time": "2026-12-31T05:00:00Z",
+          "temperature": 6.1
+        },
+        {
+          "time": "2026-12-31T06:00:00Z",
+          "temperature": 6.0
+        },
+        {
+          "time": "2026-12-31T07:00:00Z",
+          "temperature": 5.9
+        },
+        {
+          "time": "2026-12-31T08:00:00Z",
+          "temperature": 6.0
+        },
+        {
+          "time": "2026-12-31T09:00:00Z",
+          "temperature": 6.3
         }
       ],
       "errors": []
